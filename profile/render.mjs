@@ -33,8 +33,8 @@ const THEMES = {
     sq: [0.09, 0.2, 0.34, 0.52, 0.68].map((l) => hsl(H, Math.min(1, S), l)),
   },
   light: {
-    card: '#FCF6F1', portraitInvert: true, border: '#EBDCD1', text: '#1F130D', sub: '#7B6B61', tile: '#F4EAE2',
-    sq: [0.91, 0.79, 0.64, 0.5, 0.36].map((l) => hsl(H, Math.min(1, S), l)),
+    card: '#FFF8F2', portraitInvert: true, border: '#E3CDBD', text: '#140A05', sub: '#5C4B41', tile: '#F5E6DA',
+    sq: [0.87, 0.7, 0.55, 0.45, 0.28].map((l) => hsl(H, Math.min(1, S), l)),
   },
 };
 const ACC = (t) => t.sq[3];
