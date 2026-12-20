@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-20T09:17:38.024Z",
+ "fetchedAt": "2026-12-20T21:46:31.307Z",
  "createdAt": "2024-11-04T03:23:06Z",
  "followers": 0,
  "prs": 0,
@@ -1480,7 +1480,7 @@
    "color": "#e34c26"
   },
   "JavaScript": {
-   "size": 237306,
+   "size": 260409,
    "color": "#f1e05a"
   }
  }
