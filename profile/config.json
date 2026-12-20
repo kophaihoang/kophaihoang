@@ -1,0 +1,63 @@
+{
+  "username": "kophaihoang",
+  "name": "HOANG",
+  "role": "MIS student building AI tools for e-commerce, video and automation",
+  "location": "Ho Chi Minh City, Viet Nam",
+  "accent": "#FF6A1A",
+  "photo": { "file": "profile/photo.png", "crop": { "x": 100, "y": 0, "size": 232 } },
+  "about": [
+    { "message": "build: KOC management system for 3 brands", "date": "now" },
+    { "message": "ship: Threads Video Maker", "date": "this month" },
+    { "message": "learn: multi-agent chatbots with n8n", "date": "this year" },
+    { "message": "init: MIS @ Banking University HCMC", "date": "2023" }
+  ],
+  "stack": [
+    { "label": "Python", "icon": "python" },
+    { "label": "FastAPI", "icon": "fastapi" },
+    { "label": "Node.js", "icon": "nodedotjs" },
+    { "label": "Fastify", "icon": "fastify" },
+    { "label": "JavaScript", "icon": "javascript" },
+    { "label": "n8n", "icon": "n8n" },
+    { "label": "FFmpeg", "icon": "ffmpeg" },
+    { "label": "Gemini", "icon": "googlegemini" },
+    { "label": "Claude", "icon": "claude" },
+    { "label": "PostgreSQL", "icon": "postgresql" },
+    { "label": "SQLite", "icon": "sqlite" },
+    { "label": "Supabase", "icon": "supabase" },
+    { "label": "Docker", "icon": "docker" },
+    { "label": "Chrome Ext", "icon": "googlechrome" },
+    { "label": "GA4", "icon": "googleanalytics" },
+    { "label": "Git", "icon": "git" }
+  ],
+  "projects": [
+    {
+      "name": "KOC & Sample Manager",
+      "url": "https://kophaihoang.github.io",
+      "description": "Web app for KOC and sample-shipping operations, running 24/7 for 3 e-commerce brands.",
+      "tags": ["Node.js", "Fastify", "SQLite", "TikTok Shop API"]
+    },
+    {
+      "name": "Threads Video Maker",
+      "url": "https://kophaihoang.github.io",
+      "description": "Turns a Threads post link into a TikTok-style vertical video with AI voice.",
+      "tags": ["FastAPI", "Playwright", "Gemini", "FFmpeg"]
+    },
+    {
+      "name": "Bot Chan That",
+      "url": "https://github.com/kophaihoang/chanthat-town",
+      "description": "Multi-agent Messenger sales chatbot for a shoe shop, with VietQR payments.",
+      "tags": ["n8n", "PostgreSQL", "Supabase"]
+    },
+    {
+      "name": "SubFlow AI",
+      "url": "https://kophaihoang.github.io",
+      "description": "YouTube player with bilingual subtitles and AI terminology protection.",
+      "tags": ["AI", "Subtitles", "Web"]
+    }
+  ],
+  "links": [
+    { "key": "portfolio", "label": "Portfolio", "url": "https://kophaihoang.github.io" },
+    { "key": "github", "label": "GitHub", "url": "https://github.com/kophaihoang" },
+    { "key": "email", "label": "Email", "url": "mailto:kophaileviethoang@gmail.com" }
+  ]
+}

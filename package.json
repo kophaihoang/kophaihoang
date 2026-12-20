@@ -1,0 +1,14 @@
+{
+  "name": "kophaihoang-profile",
+  "private": true,
+  "type": "module",
+  "description": "Draws the GitHub profile cards in profile/cards and writes readme.md",
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs"
+  },
+  "dependencies": {
+    "sharp": "^0.35.6",
+    "simple-icons": "^16.41.0"
+  }
+}
